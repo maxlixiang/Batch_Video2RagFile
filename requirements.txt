@@ -1,0 +1,7 @@
+streamlit
+openai
+yt-dlp
+torch
+funasr
+modelscope
+zhconv
